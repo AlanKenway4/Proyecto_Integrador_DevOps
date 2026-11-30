@@ -17,9 +17,9 @@
 # Declare variables to be passed into your templates.
 
 images:
-  repository: ghcr.io/alankenway4
+  repository: docker.io/alankenway4
   tag: "main"
-
+  
 serviceAccounts:
   # Specifies whether service accounts should be created.
   create: true
